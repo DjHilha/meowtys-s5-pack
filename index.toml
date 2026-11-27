@@ -13210,19 +13210,39 @@ hash = "8096f2c00f0c7f5a7c1a7cad76af1a41650a525b573b4111c09aa480eb4ea839"
 
 [[files]]
 file = "config/the_vault/greed/greed.json"
-hash = "8abfba13d40eebc9787f32668baffeb63210cb34ce9f064e18103476e635e6c0"
+hash = "7599d9c26d37a3a009af1c4d0ae96b45d9da86d24220ccdcf89d7076eca58bf9"
 
 [[files]]
 file = "config/the_vault/greed/greed_box.json"
-hash = "651e2b7b0544d6258ff009770ec2541b1e179fbdb4b7c6002012bb89872c2c20"
+hash = "0d3712c5e1c6422426591190deb6fa755096822070747c0514603ebdd885bdf3"
 
 [[files]]
 file = "config/the_vault/greed/greed_cauldron.json"
 hash = "5cff37f0c1827933c3d2e302e8fb978af1aaaac434c9c27471cb8644b1f8f5ba"
 
 [[files]]
+file = "config/the_vault/greed/greed_challenges.json"
+hash = "43478c2cf1cab9b596fc387301aac11e9f45dc9085c1dec663267cda90cbacaa"
+
+[[files]]
+file = "config/the_vault/greed/greed_clusters.json"
+hash = "772679fc6c9e39e7f8b1f5de07a02b78325783b5e30f86928a41493170b17bf8"
+
+[[files]]
+file = "config/the_vault/greed/greed_drip.json"
+hash = "d85149de345657f5385cf3e27c1c3f72a554ef30df459baed76b8d519105ed4f"
+
+[[files]]
 file = "config/the_vault/greed/greed_gui_styles.json"
 hash = "a4b5ad4597b495ab700172ed1af5a3ca9f68553b8ad7a1f756a27aa3f8012928"
+
+[[files]]
+file = "config/the_vault/greed/greed_hunter.json"
+hash = "06771bdd2880a4aa9d9539016e987c84bf04091552336bf9ff5fd638e76b414a"
+
+[[files]]
+file = "config/the_vault/greed/greed_natives.json"
+hash = "211b626820727509f10a0fd8a235a42e6efdf29b011cbbdc4e060d621dd9367a"
 
 [[files]]
 file = "config/the_vault/greed/greed_nodes.json"
@@ -13234,15 +13254,27 @@ hash = "7d665d197c2d2b95c964c4354dccc7eebcff445b76139f601ab0fad2bb141554"
 
 [[files]]
 file = "config/the_vault/greed/greed_rush.json"
-hash = "090e6a758e5729b9291731d5f4ca18d0dedf0d1e2b934fd18be711711ccf68c9"
+hash = "613efb55a806b259fd3267037565ed79e10f21906e6f1ed2c0af4ae5a68b1956"
 
 [[files]]
 file = "config/the_vault/greed/greed_trader.json"
-hash = "6e5e1e77b75489d9ecaff3bba9d124f4f8ac081dd7092cdc85538300f6458dd5"
+hash = "74ccfbb2ecf289b4c4f7f1289b9c14319cf4e9b6263668f082360d19a030fd29"
 
 [[files]]
 file = "config/the_vault/greed/greed_tree.json"
-hash = "1d7c8fce83d1f182c9bae49ebf552b27f62516d37115ed7a5737d97c325d1062"
+hash = "f0c27c2482229389ca789234775a42c78f7d51ead7095441b9d7a0b98e78fafa"
+
+[[files]]
+file = "config/the_vault/greed/greed_vaults.json"
+hash = "f9a114df5f6efabc2fba82dd6bf8eb45d84f55fa669532f60aaec4e3ee913579"
+
+[[files]]
+file = "config/the_vault/greed/greed_wagers.json"
+hash = "58ecc3100e7df35e37044ed3d40af2d3d2f2eea87ee400be1aedc082f07f22aa"
+
+[[files]]
+file = "config/the_vault/greed/greedy_charm.json"
+hash = "83eedb65855fe170e9d0f50dc5f7c3f7d5cbdef0ddf67681e754b8ce3804c14e"
 
 [[files]]
 file = "config/the_vault/greed/trials_screen.json"
@@ -13251,6 +13283,10 @@ hash = "80f55a36af6b117628c588b622c866f70ff0494229e04a3328aa8512df12ab10"
 [[files]]
 file = "config/the_vault/greed/vault_greed_altar.json"
 hash = "b24f12deba24e2245241d3de238c3c12b5df8c34a685a2684d2903c7949a2186"
+
+[[files]]
+file = "config/the_vault/greed/vessel_fight.json"
+hash = "57d7f204d03293d5e6167c4038988ef2fc98aef3fbb68cd5ed92106a97d5b42c"
 
 [[files]]
 file = "config/the_vault/haunted_objective.json"

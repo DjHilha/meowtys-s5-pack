@@ -965,44 +965,16 @@ file = "config/the_vault/black_market.json"
 hash = "f1276b32729dfd8f495ae3655e404c3ca6f85b1f25fb1e4d439853ca603192db"
 
 [[files]]
-file = "config/the_vault/bounty/bounties.json"
-hash = "e5d4b58116a090fb29ee2ce031d8c4aab3a1120e3cc7e0ef944cf51ee7eea773"
+file = "config/the_vault/bounty/board.json"
+hash = "eaf37b02ad495df6ce7fdb013de060d28f6da66e82e64ed48324a2a22b0c6d71"
 
 [[files]]
-file = "config/the_vault/bounty/entities.json"
-hash = "4569787a39cce33c2deeb05f1852ee804e9e3671e08ca14503e9b7035701fb27"
+file = "config/the_vault/bounty/board_rewards.json"
+hash = "8b8d5fa9ffb2b288f5c389533324b6569d0afe42aa74232aa9cb79b752faf02a"
 
 [[files]]
-file = "config/the_vault/bounty/ores.json"
-hash = "af9b4bf0e972aa3b2b9484c8255050f1848911387dd038594ba3b75f8d8185af"
-
-[[files]]
-file = "config/the_vault/bounty/rewards.json"
-hash = "4bd39f50db6a2203ea979ec355f0096203a7ac71b134b3d60809dd97ca8ff375"
-
-[[files]]
-file = "config/the_vault/bounty/task/completion.json"
-hash = "653a915478f4b22b4f913ae2ffdfeea5e6be3386af43742368e29379ebb89548"
-
-[[files]]
-file = "config/the_vault/bounty/task/damage_entity.json"
-hash = "0d66cd9a5c12ea8d1f40e51c54fc8f4dac62cfeb95f79cf115650d8bbc504ae5"
-
-[[files]]
-file = "config/the_vault/bounty/task/item_discovery.json"
-hash = "e8dc0667a02b428fc8322e6608fb45f1cc4bac4eb65aa4764f26fe30d7462551"
-
-[[files]]
-file = "config/the_vault/bounty/task/item_submission.json"
-hash = "286172ecf554a2c01b392760dafa3405bee3aa6b7490c42688c947506a54bf39"
-
-[[files]]
-file = "config/the_vault/bounty/task/kill_entity.json"
-hash = "827394fb1e33cd805847d9cd391d48a2ce9505a54260dae75175a2acc91031a2"
-
-[[files]]
-file = "config/the_vault/bounty/task/mining.json"
-hash = "d65a0a8e1a8f02b2dd76a0f579fb8bc70cb3452e5498d328097e0f22e6bcceb4"
+file = "config/the_vault/bounty/board_tasks.json"
+hash = "c18e94a58dddb31b5724a2594362b8fbac3915e9079fc33c9d7d80fef9ff7c79"
 
 [[files]]
 file = "config/the_vault/card/booster_packs.json"
@@ -1046,7 +1018,7 @@ hash = "8ff0e66aa477820fe015d66d9e7a7e565e34e0a6a2d78116e1b9b3a4b7053147"
 
 [[files]]
 file = "config/the_vault/challenge/actions.json"
-hash = "8e954a0ab6b0cec94e7236118a47a5c69fef0573f6f06a2bd29b7e2d966592ef"
+hash = "b6ddc5ed58ee1aaaa8c52654d7784d3850ddc3c2e0fbb640a847d9a4b03e4d75"
 
 [[files]]
 file = "config/the_vault/challenge/curses.json"
@@ -13934,11 +13906,11 @@ hash = "4876df7fa3a956621e7b7a7c916667182745fe6e81dc5f8edee2a8ea7d15fa95"
 
 [[files]]
 file = "config/the_vault/vault_mobs.json"
-hash = "349d07255b474066715049f163d05a47cc94117a434a424110304ce935a3b216"
+hash = "91d713b80e65f0eb72c3d512b50938d232ef53110c7c6507e871d5edc1de02d6"
 
 [[files]]
 file = "config/the_vault/vault_mobs_gear.json"
-hash = "08a33aa56d03f8cc9afd577b75102d0c4adb4fa839f7f88dd78103a19d932310"
+hash = "c544a88332df9f110a40c2debc3d2c7d296f9f971750eccf1bcfad0ad4bb519c"
 
 [[files]]
 file = "config/the_vault/vault_mobs_loot.json"
@@ -13950,11 +13922,11 @@ hash = "a96a8ebca4250acf21461ce08703ed53557c4cfbbb46b69a3913ff445fedf19f"
 
 [[files]]
 file = "config/the_vault/vault_modifier_pools.json"
-hash = "b21ccf474cd13aced2fa43fbffa6b7c5b57d541faa688ef057c0fc7c0af50288"
+hash = "0f15acfa15d0aae5bbc5baad51dd377e69dbe3427c21829403bb3a9fa0d4e6d7"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
-hash = "7551b3472737978a7b0598ecafaa66827b6992ad06a082d0ebdc204458650f8f"
+hash = "e79552a78ed940416825cb695859f9b925f09ee5b93552fd187b84bb7d770248"
 
 [[files]]
 file = "config/the_vault/vault_necklace.json"

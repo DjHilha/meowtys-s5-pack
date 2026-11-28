@@ -13774,7 +13774,7 @@ hash = "64d7b426fc03de6984db38e33bd4ab067451cb21b35e5ccceb6fbbbdc2d43cc7"
 
 [[files]]
 file = "config/the_vault/theme_augment_lore.json"
-hash = "e45b474c1c5f000a9b7908e797397530b4542010de3a7e66d956864795a29e26"
+hash = "f6784c711ff4045d2dfa7a22038c00b1242b543498361f816da2347725fd1fec"
 
 [[files]]
 file = "config/the_vault/tile_groups.json"

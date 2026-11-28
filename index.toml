@@ -13618,23 +13618,31 @@ hash = "b30dd7addff2bdcbefae2fea24d5b5dfb30d651b1adcb29d387acd6f45de2e4d"
 
 [[files]]
 file = "config/the_vault/recipes/companion_relics_recipes.json"
-hash = "1fdfa8d3aabf9e8c66572b4a9d8c821a3fb7221e5d7fdaccd0483621d2f93f74"
+hash = "84fc15bc09d0cd7c89aa615f0ac670640d56e94de9a40a34899ca76cf4e41736"
 
 [[files]]
 file = "config/the_vault/recipes/companion_trails_recipes.json"
-hash = "1d02d4f71eb11e57d0ef7c60493d064f007cabd326d84d9d0415ea92bb3940f1"
+hash = "d3b9bdfa26357142d0411c39a77060fe30b7fd8ecee02563000ad422be1c12c3"
+
+[[files]]
+file = "config/the_vault/recipes/crystal_seal_recipes.json"
+hash = "2f7162fb3099a9c7d89b93b0a3e686250a9c70c72332b38c2f3ddfde26344bb3"
 
 [[files]]
 file = "config/the_vault/recipes/deck_recipes.json"
 hash = "ebaab78696b4e9b382798888719428565d7e32a157b719a4b79dd214cb86d01b"
 
 [[files]]
+file = "config/the_vault/recipes/forged_foci_recipes.json"
+hash = "955834058a300cd0135a29a9923076b7ffa5fc315305e94d1246607f9ba3cde5"
+
+[[files]]
 file = "config/the_vault/recipes/gear_recipes.json"
-hash = "c508e4374badb5c17637f25116e972f1adc317552e418e240436e0974a1f3b9e"
+hash = "d1a186c0f8e75c33932acd48632ac83ec048d53dc236153a078021e57f81a2de"
 
 [[files]]
 file = "config/the_vault/recipes/inscription_recipes.json"
-hash = "54287d694362daae5646fedb27a653efb9fc9bd5a3dc1f2d0843c633e86be5fe"
+hash = "18f3af6dd87ab948fbc9aff0b3ddf3a8df562b5ec59baeab9fb2a60d42d61422"
 
 [[files]]
 file = "config/the_vault/recipes/jewel_crafting_recipes.json"

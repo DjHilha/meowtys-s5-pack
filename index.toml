@@ -13538,7 +13538,7 @@ hash = "0a1313537efdec66638cf98c263c436c5ce08d273666bcca87946616d0be6f4d"
 
 [[files]]
 file = "config/the_vault/loot_table.json"
-hash = "b268f95e9bcc0c292c232dce9a87a54582f2ade510a15a01ed2a92f663594fc2"
+hash = "b97caffa88c87a1c7927cd2a4498cb86d64f5db30a1a7a2940ccdbf63e90d860"
 
 [[files]]
 file = "config/the_vault/magnet_table.json"

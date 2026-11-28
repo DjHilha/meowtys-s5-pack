@@ -13566,7 +13566,7 @@ hash = "5a10676d017bc9e5eb9c445fb43ca4b112f05f307da2492c4f1d2b1e078ead55"
 
 [[files]]
 file = "config/the_vault/monolith.json"
-hash = "3e53b30066cb944a734062313fc3a9290efc30b21bc267fa5c5c593c1d2801ae"
+hash = "afedf1dac26a2e06ccf09ed28ad13d62b781f7b27a97df84a4a2c1a19f6879e6"
 
 [[files]]
 file = "config/the_vault/mystery_box.json"

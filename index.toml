@@ -13670,11 +13670,11 @@ hash = "6d5e83d7eecc0ffaf91e7ed5a279aff454cb3367391c0af1df6b1d3c34bc68f0"
 
 [[files]]
 file = "config/the_vault/researches.json"
-hash = "96d9d40f8adb8934626f73c6be8c1c119df0f4317db1daebc7ff06844bc96d98"
+hash = "626a91d106980adeda7222723dc87b9ab37dca72bb58c66ddac8d340f00ec20a"
 
 [[files]]
 file = "config/the_vault/researches_groups.json"
-hash = "d4abfc75fc11202ddbb6bfd191254338ca5e898ba3134f2cb49e8c600c0f2771"
+hash = "e41b30cec47c01a0db731a09c650dd3fde4132f54e3e24142d94e2b8bdba744d"
 
 [[files]]
 file = "config/the_vault/researches_groups_styles.json"
@@ -13682,7 +13682,7 @@ hash = "cd1ee22505690a1fd31e73cc28e91fcdc0dbab6b8f53367eb905ead854a847b2"
 
 [[files]]
 file = "config/the_vault/researches_gui_styles.json"
-hash = "a246338adfe6899a204c39047581099564a1f579561b31c83f98e1ef0ca2eaef"
+hash = "d601f2c8b75f994dab9cc969b96a1e26cf8a6155d773bf43675204c26e0eea33"
 
 [[files]]
 file = "config/the_vault/royale_loot.json"

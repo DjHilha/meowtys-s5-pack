@@ -910,7 +910,7 @@ hash = "e9f979ca1f76e81801e089b625196b11d569c48bce7e4178c551a607f97381d5"
 
 [[files]]
 file = "config/the_vault/alchemy_table.json"
-hash = "21d45f48e5a165ab0ccfbf06fea053517316a8ec31e01f4e7c96d9dfae243fb5"
+hash = "f25572318278ccd23d017b88e4e6454168834e6839477e5d0a465f5e69a8adda"
 
 [[files]]
 file = "config/the_vault/ancient_copper_golem.json"
@@ -13942,7 +13942,7 @@ hash = "bf38e81c0b83b43e2e13a08b9b0535f92839ac1bfb2c27ccb7394f58c2c7718d"
 
 [[files]]
 file = "config/the_vault/vault_potion.json"
-hash = "a9f3e9651234cf54170739a17fdd4f2fe88893edfa4eb456e22f714167ead757"
+hash = "d836df19b34d46d12406c08e5154bec0226bf0eaeb2bf802a4f7d2dc00934a5a"
 
 [[files]]
 file = "config/the_vault/vault_recycler.json"

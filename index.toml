@@ -13962,7 +13962,7 @@ hash = "5d17dee8ae4769e3bbcfa2c6967447200a45bdcc5a91bd1f7737eb9f73f913c5"
 
 [[files]]
 file = "config/the_vault/vault_rune_boss.json"
-hash = "28c8cdcb75a1002dcd861246bddd5d4ca32c0aa84a11d69917144969117d1600"
+hash = "1d752b3451ba761f70d96b407098fe46fabfc0d2c18df4f1f9b159366bae802c"
 
 [[files]]
 file = "config/the_vault/vault_stash.json"

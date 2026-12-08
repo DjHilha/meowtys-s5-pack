@@ -13606,11 +13606,11 @@ hash = "07ca51313f22f5345e7c6540fc7380ad244763199a1f868a1d0f66d001632939"
 
 [[files]]
 file = "config/the_vault/quest/quests.json"
-hash = "051f8a356b9f5e1c02f37f3b82e37a9334fcb93f9377fc399e4ffbef6f5a903f"
+hash = "8bea738a4f0cf5e4729207a6e2e98a1daa797f2ce76c104701a27fca77ac7b8b"
 
 [[files]]
 file = "config/the_vault/quest/sky_quests.json"
-hash = "b1ce30470af74a82ec19899053d757f6af73ab5b16f9c1551843d7784176586e"
+hash = "b70c30f80026c427a1fef433af3ee77fc9d2fccc427115cbf42e847e633c3478"
 
 [[files]]
 file = "config/the_vault/recipes/catalyst_recipes.json"

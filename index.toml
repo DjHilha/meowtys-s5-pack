@@ -13966,7 +13966,7 @@ hash = "1d752b3451ba761f70d96b407098fe46fabfc0d2c18df4f1f9b159366bae802c"
 
 [[files]]
 file = "config/the_vault/vault_stash.json"
-hash = "a1ad9227c33691d828519ff2540320965fe3af45586677140250531c5a07c04a"
+hash = "9419193d5f4e94daf9a19043841aa480914c3159e6369a163eea3636afceefa2"
 
 [[files]]
 file = "config/the_vault/vault_stats.json"

@@ -125,7 +125,10 @@
       "name": "Deco",
       "icon": "the_vault:gilded_block",
       "items": [
-        "the_vault:vault_meat"
+        "the_vault:vault_meat",
+        "the_vault:vault_cobblestone",
+        "the_vault:vault_stone",
+        "the_vault:polished_vault_stone"
       ],
       "itemTags": [
         "the_vault:decor"

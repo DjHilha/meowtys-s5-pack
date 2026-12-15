@@ -1199,15 +1199,15 @@
     "Mega_Jump_Base": {
       "description": [
         {
-          "text": "Gives you the ability to ",
+          "text": "Launch yourself ",
           "color": "$text"
         },
         {
-          "text": "mega jump",
+          "text": "high into the air",
           "color": "$range"
         },
         {
-          "text": " up in the air.\n\n",
+          "text": ". Sprint into it to carry your run into a long leap. Your own jump never gives you fall damage.\n\n",
           "color": "$text"
         },
         {
@@ -1229,15 +1229,31 @@
     "Mega_Jump_Break_Down": {
       "description": [
         {
-          "text": "Drills you downward through blocks, breaking them in a ",
+          "text": "Summon a ",
           "color": "$text"
         },
         {
-          "text": "radius",
-          "color": "$radius"
+          "text": "springboard",
+          "color": "$name"
         },
         {
-          "text": " as you descend.\n\nThis ability only works inside vaults.\n\n",
+          "text": " at your feet for a ",
+          "color": "$text"
+        },
+        {
+          "text": "duration",
+          "color": "$duration"
+        },
+        {
+          "text": ". You and your party bounce ",
+          "color": "$text"
+        },
+        {
+          "text": "high into the air",
+          "color": "$range"
+        },
+        {
+          "text": " when you step on it, with no fall damage. Sneak to walk across without bouncing. The cooldown starts when it folds away.\n\n",
           "color": "$text"
         },
         {
@@ -1249,13 +1265,13 @@
         "cooldown",
         "manaCost",
         "rangeVertical",
-        "radius"
+        "adjustedDuration"
       ],
       "next": [
         "cooldown",
         "manaCost",
         "rangeVertical",
-        "radius"
+        "adjustedDuration"
       ]
     },
     "Mega_Jump_Break_Up": {
@@ -1355,7 +1371,7 @@
           "color": "$duration"
         },
         {
-          "text": ".\n\n",
+          "text": ". Your poison stacks up to 3 times on a mob, a 4th cast replaces the oldest.\n\n",
           "color": "$text"
         },
         {
@@ -1455,11 +1471,13 @@
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "cooldown"
       ]
@@ -2217,7 +2235,15 @@
           "color": "$ability_power"
         },
         {
-          "text": " to all mobs in a ",
+          "text": " to the ",
+          "color": "$text"
+        },
+        {
+          "text": "nearest mobs",
+          "color": "$maxTargets"
+        },
+        {
+          "text": " in a ",
           "color": "$text"
         },
         {
@@ -2258,6 +2284,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ],
@@ -2266,6 +2293,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ]
@@ -2791,6 +2819,26 @@
           "color": "$text"
         },
         {
+          "text": "Running out of ",
+          "color": "$text"
+        },
+        {
+          "text": "mana",
+          "color": "$text"
+        },
+        {
+          "text": " while it is on burns you out: it can't be turned on again for ",
+          "color": "$text"
+        },
+        {
+          "text": "30 seconds",
+          "color": "$duration"
+        },
+        {
+          "text": ", and Cooldown Speed doesn't shorten that. Turning it off yourself keeps the normal cooldown.",
+          "color": "$text"
+        },
+        {
           "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
@@ -2952,6 +3000,18 @@
         },
         {
           "text": "based of your ability power.",
+          "color": "$text"
+        },
+        {
+          "text": "\nThe further it flies, the harder it hits: ",
+          "color": "$text"
+        },
+        {
+          "text": "40%",
+          "color": "$ability_power"
+        },
+        {
+          "text": " of its damage up close, full damage from 8 blocks away. Your own blast never hurts you.",
           "color": "$text"
         },
         {
@@ -3159,7 +3219,7 @@
           "color": "$chance"
         },
         {
-          "text": " to frostbite the mob for a ",
+          "text": " to glacially imprison the mob for a ",
           "color": "$text"
         },
         {
@@ -3897,12 +3957,20 @@
           "color": "$poison"
         },
         {
-          "text": "-infused, vial that when it shatters explodes into a ",
+          "text": "-infused vial that bounces around. Every bounce leaves a ",
           "color": "$text"
         },
         {
-          "text": "poison cloud",
+          "text": "poison pool",
           "color": "$poison"
+        },
+        {
+          "text": " on the floor for 3 seconds that poisons mobs walking through it for 30% of the vial's poison, up to 3 pools. When it shatters it poisons every mob in a ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
         },
         {
           "text": ", dealing ",
@@ -3913,15 +3981,7 @@
           "color": "$ability_power"
         },
         {
-          "text": " scaled damage in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": " over a certain ",
+          "text": " scaled damage over a certain ",
           "color": "$text"
         },
         {
@@ -4243,6 +4303,7 @@
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaRefund",
         "speed",
         "maxStacks",
@@ -4252,6 +4313,7 @@
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaRefund",
         "speed",
         "maxStacks",
@@ -4281,12 +4343,14 @@
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "manaRamp",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "manaRamp",
         "cooldown"
@@ -4313,12 +4377,14 @@
       ],
       "current": [
         "damage",
+        "damageTaken",
         "luckyHitChance",
         "manaCostPerSecond",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "luckyHitChance",
         "manaCostPerSecond",
         "cooldown"
@@ -4489,11 +4555,11 @@
           "color": "$text"
         },
         {
-          "text": "Frostbite",
+          "text": "Glacial Prison",
           "color": "$chance"
         },
         {
-          "text": " talent synergy. Hypothermia is applied after the chill expires.",
+          "text": " with the Frost Bite talent. Hypothermia is applied after the chill expires.",
           "color": "$text"
         },
         {
@@ -4529,11 +4595,11 @@
           "color": "$text"
         },
         {
-          "text": "Blast Wave",
+          "text": "Shockwave",
           "color": "$name"
         },
         {
-          "text": " periodically releases a lightning shockwave around you, knocking mobs away and dealing a random percentage of your ",
+          "text": " sends out small lightning pulses that knock mobs back and deal a random percentage of your ",
           "color": "$text"
         },
         {
@@ -4541,7 +4607,7 @@
           "color": "$ability_power"
         },
         {
-          "text": ". It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
+          "text": ". Every mob a pulse hits is shocked: if it crashes into another mob, everything around the crash takes the pulse damage again. Voltaic Impact makes crashes hit harder. It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
           "color": "$text"
         },
         {
@@ -4722,6 +4788,100 @@
         "minionDamage",
         "splashRadius",
         "splashDamage"
+      ]
+    },
+    "Storm_Arrow_Meteor": {
+      "description": [
+        {
+          "text": "Shoot an arrow that marks the ground where it lands\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "After the fuse a ",
+          "color": "$text"
+        },
+        {
+          "text": "meteor",
+          "color": "$name"
+        },
+        {
+          "text": " crashes into the mark, dealing ",
+          "color": "$text"
+        },
+        {
+          "text": "damage ",
+          "color": "$ability_power"
+        },
+        {
+          "text": "based of your ability power to every mob in the ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". The mark shows you where it will land.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "ability_power",
+        "adjustedRadius",
+        "duration",
+        "cooldown",
+        "manaCost"
+      ],
+      "next": [
+        "ability_power",
+        "adjustedRadius",
+        "duration",
+        "cooldown",
+        "manaCost"
+      ]
+    },
+    "Mega_Jump_Hangtime": {
+      "description": [
+        {
+          "text": "Launch yourself ",
+          "color": "$text"
+        },
+        {
+          "text": "up",
+          "color": "$range"
+        },
+        {
+          "text": " and hover at the top for a ",
+          "color": "$text"
+        },
+        {
+          "text": "duration",
+          "color": "$duration"
+        },
+        {
+          "text": ". Sneak to drop early. You have to touch the ground before you can cast it again, and the cooldown starts when the hover ends. Your own jump never gives you fall damage.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "cooldown",
+        "manaCost",
+        "rangeVertical",
+        "adjustedDuration"
+      ],
+      "next": [
+        "cooldown",
+        "manaCost",
+        "rangeVertical",
+        "adjustedDuration"
       ]
     }
   }

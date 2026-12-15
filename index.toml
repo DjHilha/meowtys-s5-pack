@@ -15667,8 +15667,8 @@ file = "mods/vaultfilters-1.33.0.jar"
 hash = "1e51cc442b207286eabb9011839ba08bf1fc09900cc06399b3fe5e3e7931063f"
 
 [[files]]
-file = "mods/vaultfruitbag-1.0.1.jar"
-hash = "8df9f0efb5d1775f94870d22ebd5456d5473d8350aa988c4a95c6e3742e31cc3"
+file = "mods/vaultfruitbag-1.0.2-VH22.0.3.jar"
+hash = "ba270f9995854f6e16b9626173aede54fac1e6f1eac0e5dce67e3d34c7f561f8"
 
 [[files]]
 file = "mods/vaultintegrations-1.18.2-1.0.18.jar"

@@ -15419,8 +15419,8 @@ file = "mods/comforts-forge-1.18.2-5.0.0.6.jar"
 hash = "10da8248a7e9440a84394a4b78410ec6ab85d66f521cfc3f87849dfada3a65d7"
 
 [[files]]
-file = "mods/companioncodex-1.2.3.jar"
-hash = "eddd2daf4d19d5a80cef47c8df1cd3baa39c55a1f20e377682136463e7941f6e"
+file = "mods/companioncodex-1.4.1.jar"
+hash = "3cda18b639f8e5ac8e9d8594533cb43aa0ee3f3233eca0c082360f3871588f0c"
 
 [[files]]
 file = "mods/connectivity-1.18.2-3.2.jar"

@@ -135,6 +135,7 @@
     "the_vault:ore_echo": 256.0
   },
   "treasureRoomsOpened": 3400.0,
+  "championsKilled": 4000.0,
   "mobsKilled": {
     "minecraft:default": 0.0,
 
@@ -186,7 +187,9 @@
 
     "minecraft:vindicator": 44.0,
     "minecraft:evoker": 96.0,
+    "minecraft:illusioner": 96.0,
     "minecraft:pillager": 62.0,
+    "the_vault:grenadier": 62.0,
     "minecraft:ravager": 198.0,
     "minecraft:polar_bear": 141.0,
     "minecraft:magma_cube": 110.0,
@@ -409,7 +412,7 @@
     "monolith": {
       "BAILED": 0,
       "FAILED": 0,
-      "COMPLETED": 7000
+      "COMPLETED": 12000
     },
     "cake": {
       "BAILED": 0,
@@ -435,6 +438,11 @@
       "BAILED": 0,
       "FAILED": 0,
       "COMPLETED": 0
+    },
+    "raw": {
+      "BAILED": 0,
+      "FAILED": 0,
+      "COMPLETED": 2000
     }
   }
 }

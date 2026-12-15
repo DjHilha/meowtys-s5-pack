@@ -460,27 +460,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 1,
-                "max": 2
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -694,32 +673,6 @@
               }
             ],
             "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 2,
-                    "max": 2
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
-                }
-              }
-            ],
-            "weight": 20.0
           },
           {
             "type": "take_no_damage",
@@ -2235,7 +2188,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -2266,7 +2218,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -4685,7 +4636,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -4716,7 +4666,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -7135,7 +7084,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -7166,7 +7114,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -7812,27 +7759,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 1,
-                "max": 3
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -8046,32 +7972,6 @@
               }
             ],
             "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 2,
-                    "max": 2
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
-                }
-              }
-            ],
-            "weight": 50.0
           },
           {
             "type": "take_no_damage",
@@ -9587,7 +9487,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -9618,7 +9517,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -12037,7 +11935,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -12068,7 +11965,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -14487,7 +14383,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -14518,7 +14413,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -15164,27 +15058,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 2,
-                "max": 4
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -15394,32 +15267,6 @@
                   "type": "bingo",
                   "name": "Flawlessly Mine Ores",
                   "icon": "the_vault:textures/gui/bingo/nodamageores.png"
-                }
-              }
-            ],
-            "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 2,
-                    "max": 2
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
                 }
               }
             ],
@@ -16939,7 +16786,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -16970,7 +16816,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -19389,7 +19234,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -19420,7 +19264,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -21839,7 +21682,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -21870,7 +21712,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -22516,27 +22357,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 3,
-                "max": 5
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -22746,32 +22566,6 @@
                   "type": "bingo",
                   "name": "Flawlessly Mine Ores",
                   "icon": "the_vault:textures/gui/bingo/nodamageores.png"
-                }
-              }
-            ],
-            "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 3,
-                    "max": 3
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
                 }
               }
             ],
@@ -24291,7 +24085,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -24322,7 +24115,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -26741,7 +26533,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -26772,7 +26563,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -29191,7 +28981,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -29222,7 +29011,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -29868,27 +29656,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 4,
-                "max": 8
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -30098,32 +29865,6 @@
                   "type": "bingo",
                   "name": "Flawlessly Mine Ores",
                   "icon": "the_vault:textures/gui/bingo/nodamageores.png"
-                }
-              }
-            ],
-            "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 4,
-                    "max": 5
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
                 }
               }
             ],
@@ -31643,7 +31384,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -31674,7 +31414,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -34093,7 +33832,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -34124,7 +33862,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -36543,7 +36280,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -36574,7 +36310,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -37220,27 +36955,6 @@
           },
           {
             "type": "kill_entity",
-            "filter": "@the_vault:mob_type/champion",
-            "counter": {
-              "type": "target",
-              "target": {
-                "type": "uniform",
-                "min": 6,
-                "max": 12
-              },
-              "variables": {
-                "targetPlayerContribution": 1.0
-              }
-            },
-            "renderer": {
-              "type": "bingo",
-              "name": "Kill Champion",
-              "icon": "the_vault:textures/gui/bingo/killchampion.png"
-            },
-            "weight": 100.0
-          },
-          {
-            "type": "kill_entity",
             "filter": "@the_vault:mob_type/dungeon_boss",
             "counter": {
               "type": "target",
@@ -37450,32 +37164,6 @@
                   "type": "bingo",
                   "name": "Flawlessly Mine Ores",
                   "icon": "the_vault:textures/gui/bingo/nodamageores.png"
-                }
-              }
-            ],
-            "weight": 100.0
-          },
-          {
-            "type": "take_no_damage",
-            "children": [
-              {
-                "type": "kill_entity",
-                "filter": "@the_vault:mob_type/champion",
-                "counter": {
-                  "type": "target",
-                  "target": {
-                    "type": "uniform",
-                    "min": 5,
-                    "max": 6
-                  },
-                  "variables": {
-                    "targetPlayerContribution": 0.25
-                  }
-                },
-                "renderer": {
-                  "type": "bingo",
-                  "name": "Flawlessly Kill Champions",
-                  "icon": "the_vault:textures/gui/bingo/nodamagechampion.png"
                 }
               }
             ],
@@ -38995,7 +38683,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -39026,7 +38713,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -41445,7 +41131,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -41476,7 +41161,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -43895,7 +43579,6 @@
               "the_vault:vault/rooms/omega/mine2",
               "the_vault:vault/rooms/omega/painting1",
               "the_vault:vault/rooms/omega/vendor1",
-              "the_vault:vault/rooms/omega/vendor2",
               "the_vault:vault/rooms/omega/vendor3",
               "the_vault:vault/rooms/omega/pixel1",
               "the_vault:vault/rooms/omega/warehouse"
@@ -43926,7 +43609,6 @@
                 "the_vault:vault/rooms/omega/mine2",
                 "the_vault:vault/rooms/omega/painting1",
                 "the_vault:vault/rooms/omega/vendor1",
-                "the_vault:vault/rooms/omega/vendor2",
                 "the_vault:vault/rooms/omega/vendor3",
                 "the_vault:vault/rooms/omega/pixel1",
                 "the_vault:vault/rooms/omega/warehouse"
@@ -44108,6 +43790,305 @@
               }
             ],
             "weight": 100.0
+          }
+        ]
+      }
+    ],
+    "the_vault:greed_task_challenges": [
+      {
+        "level": 0,
+        "type": "bingo",
+        "width": 3,
+        "height": 1,
+        "renderer": {
+          "type": "bingo"
+        },
+        "firstBingo": [],
+        "subsequentBingo": [],
+        "tasks": [
+          {
+            "type": "kill_entity",
+            "filter": "@the_vault:horde",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 15,
+                "max": 20
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Kill Horde Mobs",
+              "text": "Kill {target} horde mobs within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidhorde.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "kill_entity",
+            "filter": "@the_vault:assassin",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 4,
+                "max": 6
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Kill Assassins",
+              "text": "Kill {target} assassins within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidassassin.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:wooden",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 5,
+                "max": 7
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Wooden Chests",
+              "text": "Loot {target} wooden chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidwooden.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:gilded",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Gilded Chests",
+              "text": "Loot {target} gilded chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidgilded.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:ornate",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Ornate Chests",
+              "text": "Loot {target} ornate chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidornate.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:living",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Living Chests",
+              "text": "Loot {target} living chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidliving.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "mine_block",
+            "filter": "the_vault:coin_pile[size=1]",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 3,
+                "max": 4
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Coins",
+              "text": "Mine {target} coin piles within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidcoins.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "take_damage",
+            "filter": "@the_vault:mobs",
+            "phase": "PRE_MITIGATION",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 200.0,
+                "max": 200.0
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Mitigate Damage",
+              "text": "Take {target} damage from mobs within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/mitigate_damage.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "take_no_damage",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 30
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Take No Damage",
+                  "text": "Take no damage for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/resilient.png"
+                }
+              }
+            ],
+            "weight": 50.0
+          },
+          {
+            "type": "use_no_mana",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 45
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Use No Mana",
+                  "text": "Use no mana for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/draining.png"
+                }
+              }
+            ],
+            "weight": 50.0
+          },
+          {
+            "type": "deal_no_damage",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 20
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Deal No Damage",
+                  "text": "Deal no damage for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/safezone.png"
+                }
+              }
+            ],
+            "weight": 50.0
           }
         ]
       }

@@ -186,18 +186,6 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 1,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
                         "ITEM": "minecraft:emerald",
                         "AMOUNT": 32,
                         "NBT": "{}"
@@ -308,6 +296,18 @@
     { "minLevel": 20,
         "shardTradePrice": 3600,
         "shardTrades": [
+            {
+                "value": {
+                    "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
             {
                 "value": {
                     "item": {
@@ -503,7 +503,7 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:vault_catalyst_chaos",
+                        "ITEM": "the_vault:crystal_seal_chaos",
                         "AMOUNT": 1,
                         "NBT": "{}"
                     },
@@ -730,18 +730,6 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 1,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
                         "ITEM": "the_vault:vault_catalyst_infused",
                         "AMOUNT": 1,
                         "NBT": "{\"pool\": \"the_vault:black_market\"}"
@@ -816,6 +804,18 @@
     { "minLevel": 50,
         "shardTradePrice": 4500,
         "shardTrades": [
+            {
+                "value": {
+                    "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
             {
                 "value": {
                     "item": {
@@ -1036,13 +1036,13 @@
                 "value": {
                     "item": {
                         "ITEM": "the_vault:chaotic_focus",
-                        "AMOUNT": 3,
+                        "AMOUNT": 1,
                         "NBT": "{}"
                     },
-                    "minPrice": 1200,
-                    "maxPrice": 1800
+                    "minPrice": 3900,
+                    "maxPrice": 5700
                 },
-                "weight": 32
+                "weight": 2
             },
             {
                 "value": {
@@ -1095,7 +1095,7 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:vault_catalyst_chaos",
+                        "ITEM": "the_vault:crystal_seal_chaos",
                         "AMOUNT": 1,
                         "NBT": "{}"
                     },
@@ -1346,30 +1346,6 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 1,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 2,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 900,
-                    "maxPrice": 1500
-                },
-                "weight": 12
-            },
-            {
-                "value": {
-                    "item": {
                         "ITEM": "the_vault:vault_catalyst_infused",
                         "AMOUNT": 1,
                         "NBT": "{\"pool\": \"the_vault:black_market\"}"
@@ -1432,72 +1408,12 @@
                     "item": {
                         "ITEM": "the_vault:booster_pack",
                         "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:stat_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
                         "NBT": "{\"id\": \"the_vault:mix_pack\"}"
                     },
                     "minPrice": 4500,
                     "maxPrice": 6000
                 },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:resource_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:arcane_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 12
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_arcane_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 3
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_stat_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 3
+                "weight": 60
             },
             {
                 "value": {
@@ -1509,13 +1425,25 @@
                     "minPrice": 4500,
                     "maxPrice": 6000
                 },
-                "weight": 3
+                "weight": 9
             }
         ]
     },
     { "minLevel": 75,
         "shardTradePrice": 4500,
         "shardTrades": [
+            {
+                "value": {
+                    "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
             {
                 "value": {
                     "item": {
@@ -1748,13 +1676,13 @@
                 "value": {
                     "item": {
                         "ITEM": "the_vault:chaotic_focus",
-                        "AMOUNT": 3,
+                        "AMOUNT": 1,
                         "NBT": "{}"
                     },
-                    "minPrice": 1200,
-                    "maxPrice": 1800
+                    "minPrice": 3900,
+                    "maxPrice": 5700
                 },
-                "weight": 32
+                "weight": 2
             },
             {
                 "value": {
@@ -1831,7 +1759,7 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:vault_catalyst_chaos",
+                        "ITEM": "the_vault:crystal_seal_chaos",
                         "AMOUNT": 1,
                         "NBT": "{}"
                     },
@@ -2082,18 +2010,6 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 1,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
                         "ITEM": "the_vault:vault_catalyst_infused",
                         "AMOUNT": 1,
                         "NBT": "{\"pool\":\"the_vault:black_market\"}"
@@ -2121,72 +2037,12 @@
                     "item": {
                         "ITEM": "the_vault:booster_pack",
                         "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:stat_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
                         "NBT": "{\"id\": \"the_vault:mix_pack\"}"
                     },
                     "minPrice": 4500,
                     "maxPrice": 6000
                 },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:resource_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 16
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:arcane_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 12
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_arcane_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 3
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_stat_pack\"}"
-                    },
-                    "minPrice": 4500,
-                    "maxPrice": 6000
-                },
-                "weight": 3
+                "weight": 60
             },
             {
                 "value": {
@@ -2198,11 +2054,12 @@
                     "minPrice": 4500,
                     "maxPrice": 6000
                 },
-                "weight": 3
+                "weight": 9
             }
         ]
     }
   ],
+  "championShardMultiplier": 10,
   "defaultShardDrops": {
     "min": 3,
     "max": 3,
@@ -2227,11 +2084,6 @@
     "@the_vault:assassin": {
         "min": 6,
         "max": 12,
-        "chance": 1.0
-    },
-    "@the_vault:mob_type/champion": {
-        "min": 60,
-        "max": 140,
         "chance": 1.0
     },
     "the_vault:healer": {
